@@ -40,7 +40,7 @@ def search_keywords(lat, lng, keywords=None, radius=1000):
     return all_places
 
 st.markdown("""<style>
-.block-container {max-width: 1440px; padding-top: 2rem;}
+.block-container {max-width: 1440px; padding-top: 5rem;}
 .stButton button, .stFormSubmitButton button {border-radius: 12px; font-weight: 700;}
 [data-testid="stVerticalBlockBorderWrapper"] {border-radius: 14px;}
 .brand {font-size: 2.3rem; font-weight: 800; letter-spacing: -0.06em; color: #216b4c;}
