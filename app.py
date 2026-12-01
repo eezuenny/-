@@ -103,7 +103,7 @@ if 'result' in st.session_state:
                         st.link_button('카카오맵 상세 정보 ↗', p['place_url'])
     with right:
         st.markdown('**주변 지도**')
-        m = folium.Map(location=[lat, lng], zoom_start=15, tiles='CartoDB positron')
+        m = folium.Map(location=[lat, lng], zoom_start=15, tiles='OpenStreetMap')
         folium.Marker([lat, lng], tooltip='입력한 주소', icon=folium.Icon(color='blue', icon='home')).add_to(m)
         folium.Circle([lat, lng], radius=radius, color='#216b4c', fill=True, fill_opacity=0.07).add_to(m)
         for i, p in enumerate(places, 1):
